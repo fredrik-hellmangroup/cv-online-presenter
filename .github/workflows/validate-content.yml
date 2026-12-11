@@ -76,7 +76,7 @@ jobs:
           if ("v$fileVersion" -cne $env:APP_VERSION) {
             throw "VERSION ($fileVersion) does not match release tag $($env:APP_VERSION)."
           }
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: npm
